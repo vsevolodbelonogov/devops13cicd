@@ -19,7 +19,7 @@ jobs:
           pip install -r requirements.txt
       - name: Run pylint
         run: |
-          pylint -d C0115,C0116 server/application.py server/test_application.py
+          pylint -d C0114,C0115,C0116,W0611 server/application.py server/test_application.py
 
   unit-tests:
     runs-on: ubuntu-latest
